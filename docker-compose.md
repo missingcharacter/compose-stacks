@@ -38,6 +38,7 @@ Create `/etc/systemd/system/docker-cleanup.timer` with this content:
 Description=Docker cleanup timer
 
 [Timer]
+OnBootSec=12h
 OnUnitInactiveSec=12h
 
 [Install]
