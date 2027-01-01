@@ -36,7 +36,7 @@ services:
     environment:
       DATABASE_URL: postgresql://umami:<DB Password>@db:5432/umami
       DATABASE_TYPE: postgresql
-      HASH_SALT: <Replace me with a random string>
+      APP_SECRET: <Replace me with a random string, e.g. `openssl rand -hex 32`>
     depends_on:
       - db
     restart: always
